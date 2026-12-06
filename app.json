@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Crew Event",
+    "slug": "crew-event",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#f5f7fb" },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#f5f7fb" } },
+    "web": { "bundler": "metro" }
+  }
+}
